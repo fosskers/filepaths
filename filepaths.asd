@@ -8,7 +8,7 @@
   :in-order-to ((test-op (test-op :filepaths/tests))))
 
 (defsystem "filepaths/tests"
-  :depends-on (:filepaths :parachute)
+  :depends-on (:filepaths :know)
   :components ((:module "tests" :components ((:file "tests"))))
   :description "Test system for filepaths"
-  :perform (test-op (op c) (symbol-call :parachute :test :filepaths/tests)))
+  :perform (test-op (op c) (symbol-call :know :run-tests :filepaths/tests)))
